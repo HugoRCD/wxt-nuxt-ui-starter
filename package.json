@@ -4,7 +4,7 @@
   "description": "manifest.json description",
   "private": true,
   "version": "0.0.0",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "type": "module",
   "scripts": {
     "dev": "wxt",
@@ -23,12 +23,12 @@
     "@shelve/cli": "^4.2.0",
     "@vitejs/plugin-vue": "^5.2.4",
     "@vueuse/core": "^13.9.0",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^4.6.5"
   },
   "devDependencies": {
     "@hrcd/eslint-config": "^3.0.3",
-    "@types/chrome": "^0.3.9",
+    "@types/chrome": "^0.3.10",
     "@wxt-dev/module-vue": "^1.0.3",
     "eslint": "^9.39.5",
     "typescript": "5.9.3",
